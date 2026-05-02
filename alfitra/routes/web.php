@@ -18,3 +18,6 @@ Route::get('/biodata/{nama}/{npm}', function ($nama,$npm) {
     echo "Nama :" .$nama. " <br>";
     echo "NPM : 123345" .$nama. "<br>";
 });
+
+use App\Http\Controllers\BarangController;
+route::get("/barang" , [BarangController::class,"index"]);
