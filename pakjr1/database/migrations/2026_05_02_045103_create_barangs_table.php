@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('barangs', function (Blueprint $table) {
             $table->id();
-            $table->string("nama_barang",50);
+            $table->string("nama_barang", 50);
             $table->integer("jumlah");
             $table->boolean("status");
             $table->decimal("harga");
