@@ -23,14 +23,35 @@ class BarangController extends Controller
         return view("barang.create", ['title' => 'Tambah Barang']);
     }
     
+    
     //detail/show
+    function show ()
+    {
+       return view("barang.index",['title'=>'tampilkan barang']);
+    }
 
     //edit
+    function edit ()
+    {
+       return view("barang.edit",['title'=>'edit barang']);
+    }
 
     //update
+    function update ()
+    {
+       return view("barang.edit",['title'=>'update barang']);
+    }
 
     //save
+    function save ()
+    {
+       return view("barang.create",['title'=>'simpan barang']);
+    }
 
     //delete
+    function destroy ()
+    {
+       return view("barang.edit",['title'=>'hapus barang']);
+    }
    
 }
