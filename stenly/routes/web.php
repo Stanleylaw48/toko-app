@@ -1,4 +1,5 @@
 <?php
+use App\Http\Controllers\SupplierController;
 
 
 use Illuminate\Support\Facades\Route;
@@ -33,6 +34,7 @@ Route::get("/barang/edit/{id}", [BarangController::class, "edit"]);
 Route::post("/barang", [BarangController::class, "store"]);
 Route::put("/barang/update/{id}", [BarangController::class, "update"]);
 Route::delete("/barang/{id}", [BarangController::class, "destroy"]);
+Route::resource('supplier', SupplierController::class);
 //
 //
 //
